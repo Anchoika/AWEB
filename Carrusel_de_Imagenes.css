@@ -1,0 +1,44 @@
+*{
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+}
+
+html{
+    font-size: 62.5%;
+}
+
+body{
+    font-size: 1.6rem;
+    padding: 2rem;
+    height: 100vh;
+    background: linear-gradient(to right bottom, green,yellow 30%,white);
+}
+
+section{
+    display: flex;
+    height: 250px;
+}
+
+section img{
+
+    width: 0px;
+    flex-grow: 1;
+    object-fit: cover;
+    opacity: 0.3;
+    transition: 4s ease;
+}
+
+section img:hover{
+    width: 300px;
+    opacity: 1;
+    filter: contrast(40%);
+}
+
+section img:first-child{
+    border-top-left-radius: ;
+}
+
+section img:last-child{
+
+}
